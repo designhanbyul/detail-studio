@@ -277,15 +277,13 @@ let images = [];       // {id, name, objectUrl, cloudUrl, status:'local'|'cloud'
 let selected = new Set();
 let dragId = null;
 let codeTimer = null;
-let cloudConfig = JSON.parse(localStorage.getItem('cloudConfig') || 'null');
+let cloudConfig = {name:"dwa9u8kkt", preset:"dwa9u8kkt"};
 
 /* ── INIT ── */
 (function init(){
-  if(cloudConfig){
-    document.getElementById('cloudName').value   = cloudConfig.name;
-    document.getElementById('cloudPreset').value = cloudConfig.preset;
-    applyCloudConnected();
-  }
+  document.getElementById('cloudName').value   = cloudConfig.name;
+  document.getElementById('cloudPreset').value = cloudConfig.preset;
+  applyCloudConnected();
 })();
 
 /* ── CLOUDINARY ── */
