@@ -1,0 +1,23 @@
+{
+  "manufacturer": "oki",
+  "models": [
+    {"model": "OKI B432", "aliases": ["B432", "B432dn"], "color": "mono", "type": "laser", "driver_names": ["OKI B432(PCL6)", "OKI B432 PCL6", "OKI B432(PS)"]},
+    {"model": "OKI B512", "aliases": ["B512", "B512dn"], "color": "mono", "type": "laser", "driver_names": ["OKI B512(PCL6)", "OKI B512(PS)"]},
+    {"model": "OKI B513dn", "aliases": ["B513", "B513dn"], "color": "mono", "type": "laser", "driver_names": ["OKI B513(PCL6)", "OKI B513(PS)"]},
+    {"model": "OKI B412", "aliases": ["B412", "B412dn"], "color": "mono", "type": "laser", "driver_names": ["OKI B412(PCL6)"]},
+    {"model": "OKI B731", "aliases": ["B731", "B731dn", "B721"], "color": "mono", "type": "laser", "driver_names": ["OKI B731(PCL6)"]},
+    {"model": "OKI C332", "aliases": ["C332", "C332dn"], "color": "color", "type": "laser", "driver_names": ["OKI C332(PCL6)", "OKI C332(PS)"]},
+    {"model": "OKI C532", "aliases": ["C532", "C532dn"], "color": "color", "type": "laser", "driver_names": ["OKI C532(PCL6)"]},
+    {"model": "OKI C531dn", "aliases": ["C531", "C531dn"], "color": "color", "type": "laser", "driver_names": ["OKI C531(PCL6)"]},
+    {"model": "OKI C650dn", "aliases": ["C650", "C650dn"], "color": "color", "type": "laser", "driver_names": ["OKI C650(PCL6)", "OKI C650(PS)"]},
+    {"model": "OKI C824", "aliases": ["C824", "C824dn", "C834", "C844"], "color": "color", "type": "laser", "driver_names": ["OKI C824(PCL6)"]},
+    {"model": "OKI C830n", "aliases": ["C830", "C830n", "C830dn"], "color": "color", "type": "laser", "driver_names": ["OKI C830(PCL6)"]},
+    {"model": "OKI MB472", "aliases": ["MB472", "MB472dnw", "MB492"], "color": "mono", "type": "laser-mfp", "driver_names": ["OKI MB472(PCL6)"]},
+    {"model": "OKI MB562", "aliases": ["MB562", "MB562dnw"], "color": "mono", "type": "laser-mfp", "driver_names": ["OKI MB562(PCL6)"]},
+    {"model": "OKI MC363", "aliases": ["MC363", "MC363dn", "MC573"], "color": "color", "type": "laser-mfp", "driver_names": ["OKI MC363(PCL6)"]},
+    {"model": "OKI MC853", "aliases": ["MC853", "MC853dn", "MC873"], "color": "color", "type": "laser-mfp", "driver_names": ["OKI MC853(PCL6)"]},
+    {"model": "OKI ES5442", "aliases": ["ES5442", "ES5442dn"], "color": "color", "type": "laser", "driver_names": ["OKI ES5442(PCL6)"]},
+    {"model": "OKI Pro1050", "aliases": ["Pro1050", "Pro1040"], "color": "color", "type": "label", "driver_names": ["OKI Pro1050"]},
+    {"model": "OKI ML5721", "aliases": ["ML5721", "ML5791", "ML5790"], "color": "mono", "type": "dot-matrix", "driver_names": ["OKI ML5721"]}
+  ]
+}

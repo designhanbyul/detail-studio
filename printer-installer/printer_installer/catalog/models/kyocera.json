@@ -1,0 +1,22 @@
+{
+  "manufacturer": "kyocera",
+  "models": [
+    {"model": "Kyocera ECOSYS M2540dn", "aliases": ["ECOSYS M2540dn", "M2540dn", "M2540", "M2635dn", "M2640idw"], "color": "mono", "type": "laser-mfp", "driver_names": ["Kyocera ECOSYS M2540dn KX", "Kyocera ECOSYS M2540dn"]},
+    {"model": "Kyocera ECOSYS M2040dn", "aliases": ["ECOSYS M2040dn", "M2040dn", "M2040", "M2135dn"], "color": "mono", "type": "laser-mfp", "driver_names": ["Kyocera ECOSYS M2040dn KX"]},
+    {"model": "Kyocera ECOSYS M3145dn", "aliases": ["ECOSYS M3145dn", "M3145dn", "M3145", "M3645dn", "M3655idn"], "color": "mono", "type": "laser-mfp", "driver_names": ["Kyocera ECOSYS M3145dn KX"]},
+    {"model": "Kyocera ECOSYS P2040dn", "aliases": ["ECOSYS P2040dn", "P2040dn", "P2040", "P2235dn"], "color": "mono", "type": "laser", "driver_names": ["Kyocera ECOSYS P2040dn KX"]},
+    {"model": "Kyocera ECOSYS P3145dn", "aliases": ["ECOSYS P3145dn", "P3145dn", "P3145", "P3155dn"], "color": "mono", "type": "laser", "driver_names": ["Kyocera ECOSYS P3145dn KX"]},
+    {"model": "Kyocera ECOSYS PA2000w", "aliases": ["ECOSYS PA2000w", "PA2000w", "PA2000", "PA2001w"], "color": "mono", "type": "laser", "driver_names": ["Kyocera ECOSYS PA2000w KX"]},
+    {"model": "Kyocera ECOSYS PA4500x", "aliases": ["ECOSYS PA4500x", "PA4500x", "PA4500", "PA5000x"], "color": "mono", "type": "laser", "driver_names": ["Kyocera ECOSYS PA4500x KX"]},
+    {"model": "Kyocera ECOSYS MA2100cwfx", "aliases": ["ECOSYS MA2100cwfx", "MA2100cwfx", "MA2100"], "color": "color", "type": "laser-mfp", "driver_names": ["Kyocera ECOSYS MA2100cwfx KX"]},
+    {"model": "Kyocera ECOSYS MA4500ix", "aliases": ["ECOSYS MA4500ix", "MA4500ix", "MA4500", "MA4500ifx"], "color": "mono", "type": "laser-mfp", "driver_names": ["Kyocera ECOSYS MA4500ix KX"]},
+    {"model": "Kyocera ECOSYS M5526cdw", "aliases": ["ECOSYS M5526cdw", "M5526cdw", "M5526", "M5521cdn"], "color": "color", "type": "laser-mfp", "driver_names": ["Kyocera ECOSYS M5526cdw KX"]},
+    {"model": "Kyocera ECOSYS P5026cdw", "aliases": ["ECOSYS P5026cdw", "P5026cdw", "P5026", "P5021cdn"], "color": "color", "type": "laser", "driver_names": ["Kyocera ECOSYS P5026cdw KX"]},
+    {"model": "Kyocera TASKalfa 2553ci", "aliases": ["TASKalfa 2553ci", "2553ci", "3253ci", "4053ci", "5053ci"], "color": "color", "type": "laser-mfp", "driver_names": ["Kyocera TASKalfa 2553ci KX", "Kyocera TASKalfa 2553ci"]},
+    {"model": "Kyocera TASKalfa 2554ci", "aliases": ["TASKalfa 2554ci", "2554ci", "3554ci", "4054ci", "5054ci"], "color": "color", "type": "laser-mfp", "driver_names": ["Kyocera TASKalfa 2554ci KX"]},
+    {"model": "Kyocera TASKalfa 3212i", "aliases": ["TASKalfa 3212i", "3212i", "4012i"], "color": "mono", "type": "laser-mfp", "driver_names": ["Kyocera TASKalfa 3212i KX"]},
+    {"model": "Kyocera TASKalfa 2020", "aliases": ["TASKalfa 2020", "2020", "2021", "2320"], "color": "mono", "type": "laser-mfp", "driver_names": ["Kyocera TASKalfa 2020 KX"]},
+    {"model": "Kyocera FS-1040", "aliases": ["FS-1040", "FS-1060DN", "1040"], "color": "mono", "type": "laser", "driver_names": ["Kyocera FS-1040 GDI"]},
+    {"model": "Kyocera FS-1120MFP", "aliases": ["FS-1120MFP", "FS-1120", "FS-1125MFP"], "color": "mono", "type": "laser-mfp", "driver_names": ["Kyocera FS-1120MFP GDI"]}
+  ]
+}

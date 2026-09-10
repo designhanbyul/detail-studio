@@ -1,0 +1,18 @@
+{
+  "manufacturer": "konicaminolta",
+  "models": [
+    {"model": "KONICA MINOLTA bizhub C258", "aliases": ["bizhub C258", "C258", "bizhub C308", "C308", "bizhub C368", "C368"], "color": "color", "type": "laser-mfp", "driver_names": ["KONICA MINOLTA C258SeriesPCL", "KONICA MINOLTA C258SeriesPS", "KONICA MINOLTA Universal PCL"]},
+    {"model": "KONICA MINOLTA bizhub C250i", "aliases": ["bizhub C250i", "C250i", "bizhub C300i", "C300i", "bizhub C360i", "C360i"], "color": "color", "type": "laser-mfp", "driver_names": ["KONICA MINOLTA C250iSeriesPCL", "KONICA MINOLTA C250iSeriesPS"]},
+    {"model": "KONICA MINOLTA bizhub C257i", "aliases": ["bizhub C257i", "C257i"], "color": "color", "type": "laser-mfp", "driver_names": ["KONICA MINOLTA C257iSeriesPCL"]},
+    {"model": "KONICA MINOLTA bizhub C227", "aliases": ["bizhub C227", "C227", "bizhub C287", "C287"], "color": "color", "type": "laser-mfp", "driver_names": ["KONICA MINOLTA C227SeriesPCL"]},
+    {"model": "KONICA MINOLTA bizhub C224e", "aliases": ["bizhub C224e", "C224e", "bizhub C284e", "C284e", "bizhub C364e", "C364e"], "color": "color", "type": "laser-mfp", "driver_names": ["KONICA MINOLTA C224eSeriesPCL"]},
+    {"model": "KONICA MINOLTA bizhub C3350i", "aliases": ["bizhub C3350i", "C3350i", "bizhub C4050i", "C4050i"], "color": "color", "type": "laser-mfp", "driver_names": ["KONICA MINOLTA C3350iSeriesPCL"]},
+    {"model": "KONICA MINOLTA bizhub C3320i", "aliases": ["bizhub C3320i", "C3320i"], "color": "color", "type": "laser-mfp", "driver_names": ["KONICA MINOLTA C3320iSeriesPCL"]},
+    {"model": "KONICA MINOLTA bizhub 4050i", "aliases": ["bizhub 4050i", "4050i", "bizhub 4750i", "4750i"], "color": "mono", "type": "laser-mfp", "driver_names": ["KONICA MINOLTA 4050iSeriesPCL"]},
+    {"model": "KONICA MINOLTA bizhub 4020i", "aliases": ["bizhub 4020i", "4020i", "bizhub 4000i", "4000i"], "color": "mono", "type": "laser-mfp", "driver_names": ["KONICA MINOLTA 4020iSeriesPCL"]},
+    {"model": "KONICA MINOLTA bizhub 227", "aliases": ["bizhub 227", "227", "bizhub 287", "287", "bizhub 367", "367"], "color": "mono", "type": "laser-mfp", "driver_names": ["KONICA MINOLTA 227SeriesPCL"]},
+    {"model": "KONICA MINOLTA bizhub 300i", "aliases": ["bizhub 300i", "300i", "bizhub 360i", "360i", "bizhub 450i", "450i"], "color": "mono", "type": "laser-mfp", "driver_names": ["KONICA MINOLTA 300iSeriesPCL"]},
+    {"model": "KONICA MINOLTA bizhub 4700P", "aliases": ["bizhub 4700P", "4700P", "bizhub 4000P"], "color": "mono", "type": "laser", "driver_names": ["KONICA MINOLTA 4700PSeriesPCL"]},
+    {"model": "KONICA MINOLTA bizhub C3100P", "aliases": ["bizhub C3100P", "C3100P", "bizhub C3110"], "color": "color", "type": "laser", "driver_names": ["KONICA MINOLTA C3100PSeriesPCL"]}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "manufacturer": "brother",
+  "models": [
+    {"model": "Brother HL-L2375DW", "aliases": ["HL-L2375DW", "L2375DW", "HL-L2375"], "color": "mono", "type": "laser", "driver_names": ["Brother HL-L2375DW series"]},
+    {"model": "Brother HL-L2340DW", "aliases": ["HL-L2340DW", "HL-L2300D", "HL-L2320D", "HL-L2360DW", "L2340"], "color": "mono", "type": "laser", "driver_names": ["Brother HL-L2340D series"]},
+    {"model": "Brother HL-L2400DW", "aliases": ["HL-L2400DW", "HL-L2440DW", "HL-L2460DW", "L2400"], "color": "mono", "type": "laser", "driver_names": ["Brother HL-L2400DW series", "Brother HL-L2460DW series"]},
+    {"model": "Brother HL-L5100DN", "aliases": ["HL-L5100DN", "HL-L5200DW", "HL-L6200DW", "L5100"], "color": "mono", "type": "laser", "driver_names": ["Brother HL-L5100DN series", "Brother HL-L5200DW series"]},
+    {"model": "Brother HL-L3230CDW", "aliases": ["HL-L3230CDW", "HL-L3210CW", "HL-L3270CDW", "L3230"], "color": "color", "type": "laser", "driver_names": ["Brother HL-L3230CDW series"]},
+    {"model": "Brother HL-L8260CDW", "aliases": ["HL-L8260CDW", "HL-L8360CDW", "L8260"], "color": "color", "type": "laser", "driver_names": ["Brother HL-L8260CDW series"]},
+    {"model": "Brother HL-1110", "aliases": ["HL-1110", "HL-1110R", "HL-1111", "1110"], "color": "mono", "type": "laser", "driver_names": ["Brother HL-1110 series"]},
+    {"model": "Brother HL-2130", "aliases": ["HL-2130", "HL-2132", "2130"], "color": "mono", "type": "laser", "driver_names": ["Brother HL-2130 series"]},
+    {"model": "Brother DCP-L2540DW", "aliases": ["DCP-L2540DW", "DCP-L2520DW", "DCP-L2500D", "L2540"], "color": "mono", "type": "laser-mfp", "driver_names": ["Brother DCP-L2540DW series"]},
+    {"model": "Brother DCP-L2550DW", "aliases": ["DCP-L2550DW", "DCP-L2535DW", "L2550"], "color": "mono", "type": "laser-mfp", "driver_names": ["Brother DCP-L2550DW series"]},
+    {"model": "Brother DCP-L2640DW", "aliases": ["DCP-L2640DW", "DCP-L2600D", "DCP-L2620DW", "L2640"], "color": "mono", "type": "laser-mfp", "driver_names": ["Brother DCP-L2640DW series"]},
+    {"model": "Brother MFC-L2750DW", "aliases": ["MFC-L2750DW", "MFC-L2710DW", "MFC-L2730DW", "L2750"], "color": "mono", "type": "laser-mfp", "driver_names": ["Brother MFC-L2750DW series"]},
+    {"model": "Brother MFC-L2860DW", "aliases": ["MFC-L2860DW", "MFC-L2820DW", "MFC-L2880DW", "L2860"], "color": "mono", "type": "laser-mfp", "driver_names": ["Brother MFC-L2860DW series"]},
+    {"model": "Brother MFC-L5700DN", "aliases": ["MFC-L5700DN", "MFC-L5900DW", "MFC-L6900DW", "L5700"], "color": "mono", "type": "laser-mfp", "driver_names": ["Brother MFC-L5700DN series"]},
+    {"model": "Brother MFC-L3750CDW", "aliases": ["MFC-L3750CDW", "MFC-L3770CDW", "DCP-L3550CDW", "L3750"], "color": "color", "type": "laser-mfp", "driver_names": ["Brother MFC-L3750CDW series"]},
+    {"model": "Brother MFC-L8900CDW", "aliases": ["MFC-L8900CDW", "MFC-L8690CDW", "L8900"], "color": "color", "type": "laser-mfp", "driver_names": ["Brother MFC-L8900CDW series"]},
+    {"model": "Brother DCP-T426W", "aliases": ["DCP-T426W", "T426W", "DCP-T420W", "T420W"], "color": "color", "type": "inkjet-mfp", "driver_names": ["Brother DCP-T426W Printer"]},
+    {"model": "Brother DCP-T520W", "aliases": ["DCP-T520W", "T520W", "DCP-T525W"], "color": "color", "type": "inkjet-mfp", "driver_names": ["Brother DCP-T520W Printer"]},
+    {"model": "Brother DCP-T720DW", "aliases": ["DCP-T720DW", "T720DW", "DCP-T725DW"], "color": "color", "type": "inkjet-mfp", "driver_names": ["Brother DCP-T720DW Printer"]},
+    {"model": "Brother DCP-T820DW", "aliases": ["DCP-T820DW", "T820DW"], "color": "color", "type": "inkjet-mfp", "driver_names": ["Brother DCP-T820DW Printer"]},
+    {"model": "Brother MFC-T920DW", "aliases": ["MFC-T920DW", "T920DW"], "color": "color", "type": "inkjet-mfp", "driver_names": ["Brother MFC-T920DW Printer"]},
+    {"model": "Brother MFC-J3930DW", "aliases": ["MFC-J3930DW", "J3930", "MFC-J3530DW"], "color": "color", "type": "inkjet-mfp", "driver_names": ["Brother MFC-J3930DW Printer"]},
+    {"model": "Brother PT-P710BT", "aliases": ["PT-P710BT", "P710BT"], "color": "mono", "type": "label", "driver_names": ["Brother PT-P710BT"]},
+    {"model": "Brother QL-800", "aliases": ["QL-800", "QL-810W", "QL-820NWB"], "color": "mono", "type": "label", "driver_names": ["Brother QL-800", "Brother QL-810W", "Brother QL-820NWB"]}
+  ]
+}

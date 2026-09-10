@@ -1,0 +1,21 @@
+{
+  "manufacturer": "xerox",
+  "models": [
+    {"model": "Xerox VersaLink C405", "aliases": ["VersaLink C405", "C405"], "color": "color", "type": "laser-mfp", "slug": "versalink-c405", "driver_names": ["Xerox VersaLink C405 PCL6", "Xerox VersaLink C405 PS", "Xerox Global Print Driver PCL6"]},
+    {"model": "Xerox VersaLink C400", "aliases": ["VersaLink C400", "C400"], "color": "color", "type": "laser", "slug": "versalink-c400", "driver_names": ["Xerox VersaLink C400 PCL6", "Xerox VersaLink C400 PS"]},
+    {"model": "Xerox VersaLink C7020", "aliases": ["VersaLink C7020", "C7020", "C7025", "C7030"], "color": "color", "type": "laser-mfp", "slug": "versalink-c7020-c7025-c7030", "driver_names": ["Xerox VersaLink C7020 PCL6", "Xerox VersaLink C7000 Series PCL6"]},
+    {"model": "Xerox VersaLink B405", "aliases": ["VersaLink B405", "B405"], "color": "mono", "type": "laser-mfp", "slug": "versalink-b405", "driver_names": ["Xerox VersaLink B405 PCL6", "Xerox VersaLink B405 PS"]},
+    {"model": "Xerox VersaLink B400", "aliases": ["VersaLink B400", "B400"], "color": "mono", "type": "laser", "slug": "versalink-b400", "driver_names": ["Xerox VersaLink B400 PCL6"]},
+    {"model": "Xerox VersaLink B7025", "aliases": ["VersaLink B7025", "B7025", "B7030", "B7035"], "color": "mono", "type": "laser-mfp", "slug": "versalink-b7025-b7030-b7035", "driver_names": ["Xerox VersaLink B7025 PCL6"]},
+    {"model": "Xerox AltaLink C8030", "aliases": ["AltaLink C8030", "C8030", "C8035", "C8045", "C8055"], "color": "color", "type": "laser-mfp", "slug": "altalink-c8030-c8035-c8045-c8055-c8070", "driver_names": ["Xerox AltaLink C8030 PCL6", "Xerox Global Print Driver PCL6"]},
+    {"model": "Xerox WorkCentre 3335", "aliases": ["WorkCentre 3335", "3335", "3345"], "color": "mono", "type": "laser-mfp", "slug": "workcentre-3335-3345", "driver_names": ["Xerox WorkCentre 3335 PCL6"]},
+    {"model": "Xerox WorkCentre 6515", "aliases": ["WorkCentre 6515", "6515"], "color": "color", "type": "laser-mfp", "slug": "workcentre-6515", "driver_names": ["Xerox WorkCentre 6515 PCL6"]},
+    {"model": "Xerox Phaser 3020", "aliases": ["Phaser 3020", "3020"], "color": "mono", "type": "laser", "slug": "phaser-3020", "driver_names": ["Xerox Phaser 3020"]},
+    {"model": "Xerox Phaser 3260", "aliases": ["Phaser 3260", "3260"], "color": "mono", "type": "laser", "slug": "phaser-3260", "driver_names": ["Xerox Phaser 3260 PCL6"]},
+    {"model": "Xerox Phaser 6510", "aliases": ["Phaser 6510", "6510"], "color": "color", "type": "laser", "slug": "phaser-6510", "driver_names": ["Xerox Phaser 6510 PCL6"]},
+    {"model": "Xerox B215", "aliases": ["B215", "Xerox B215"], "color": "mono", "type": "laser-mfp", "slug": "b215", "driver_names": ["Xerox B215 PCL6"]},
+    {"model": "Xerox B230", "aliases": ["B230", "B225", "B235"], "color": "mono", "type": "laser", "slug": "b230", "driver_names": ["Xerox B230 PCL6"]},
+    {"model": "Xerox C235", "aliases": ["C235", "C230"], "color": "color", "type": "laser-mfp", "slug": "c235", "driver_names": ["Xerox C235 PCL6"]},
+    {"model": "Xerox WorkCentre 7830", "aliases": ["WorkCentre 7830", "7830", "7835", "7845", "7855"], "color": "color", "type": "laser-mfp", "slug": "workcentre-7830-7835-7845-7855", "driver_names": ["Xerox WorkCentre 7830 PCL6"]}
+  ]
+}

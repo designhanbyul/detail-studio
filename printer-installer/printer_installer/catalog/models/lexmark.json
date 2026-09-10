@@ -1,0 +1,19 @@
+{
+  "manufacturer": "lexmark",
+  "models": [
+    {"model": "Lexmark MS431dn", "aliases": ["MS431", "MS431dn", "MS431dw", "MS331dn"], "color": "mono", "type": "laser", "driver_names": ["Lexmark MS431 Series", "Lexmark Universal v2 XL"]},
+    {"model": "Lexmark MS631dw", "aliases": ["MS631", "MS631dw", "MS632", "MS632dwe"], "color": "mono", "type": "laser", "driver_names": ["Lexmark MS631 Series", "Lexmark Universal v2 XL"]},
+    {"model": "Lexmark MS821dn", "aliases": ["MS821", "MS821dn", "MS823", "MS825"], "color": "mono", "type": "laser", "driver_names": ["Lexmark MS821 Series", "Lexmark Universal v2 XL"]},
+    {"model": "Lexmark MX431adn", "aliases": ["MX431", "MX431adn", "MX431adw", "MX331adn"], "color": "mono", "type": "laser-mfp", "driver_names": ["Lexmark MX431 Series", "Lexmark Universal v2 XL"]},
+    {"model": "Lexmark MX532adwe", "aliases": ["MX532", "MX532adwe", "MX632"], "color": "mono", "type": "laser-mfp", "driver_names": ["Lexmark MX532 Series"]},
+    {"model": "Lexmark MB2236adw", "aliases": ["MB2236", "MB2236adw", "MB2236adwe"], "color": "mono", "type": "laser-mfp", "driver_names": ["Lexmark MB2236 Series"]},
+    {"model": "Lexmark B2236dw", "aliases": ["B2236", "B2236dw"], "color": "mono", "type": "laser", "driver_names": ["Lexmark B2236 Series"]},
+    {"model": "Lexmark CS431dw", "aliases": ["CS431", "CS431dw", "CS331dw"], "color": "color", "type": "laser", "driver_names": ["Lexmark CS431 Series", "Lexmark Universal v2 XL"]},
+    {"model": "Lexmark CS531dw", "aliases": ["CS531", "CS531dw", "CS632"], "color": "color", "type": "laser", "driver_names": ["Lexmark CS531 Series"]},
+    {"model": "Lexmark CX431adw", "aliases": ["CX431", "CX431adw", "CX331adwe"], "color": "color", "type": "laser-mfp", "driver_names": ["Lexmark CX431 Series"]},
+    {"model": "Lexmark CX532adwe", "aliases": ["CX532", "CX532adwe", "CX635"], "color": "color", "type": "laser-mfp", "driver_names": ["Lexmark CX532 Series"]},
+    {"model": "Lexmark MC3224dwe", "aliases": ["MC3224", "MC3224dwe", "MC3224adwe", "MC3326"], "color": "color", "type": "laser-mfp", "driver_names": ["Lexmark MC3224 Series"]},
+    {"model": "Lexmark C3224dw", "aliases": ["C3224", "C3224dw", "C3326dw"], "color": "color", "type": "laser", "driver_names": ["Lexmark C3224 Series"]},
+    {"model": "Lexmark XC4240", "aliases": ["XC4240", "XC4140", "XC4150"], "color": "color", "type": "laser-mfp", "driver_names": ["Lexmark Universal v2 XL"]}
+  ]
+}

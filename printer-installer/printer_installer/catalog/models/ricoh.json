@@ -1,0 +1,24 @@
+{
+  "manufacturer": "ricoh",
+  "models": [
+    {"model": "RICOH IM C2000", "aliases": ["IM C2000", "IMC2000", "C2000"], "color": "color", "type": "laser-mfp", "driver_names": ["RICOH IM C2000 PCL 6", "RICOH IM C2000 PS", "RICOH PCL6 UniversalDriver V4"]},
+    {"model": "RICOH IM C2500", "aliases": ["IM C2500", "IMC2500", "C2500"], "color": "color", "type": "laser-mfp", "driver_names": ["RICOH IM C2500 PCL 6", "RICOH IM C2500 PS"]},
+    {"model": "RICOH IM C3000", "aliases": ["IM C3000", "IMC3000", "C3000"], "color": "color", "type": "laser-mfp", "driver_names": ["RICOH IM C3000 PCL 6", "RICOH IM C3000 PS"]},
+    {"model": "RICOH IM C3500", "aliases": ["IM C3500", "IMC3500", "C3500"], "color": "color", "type": "laser-mfp", "driver_names": ["RICOH IM C3500 PCL 6", "RICOH IM C3500 PS"]},
+    {"model": "RICOH IM C300", "aliases": ["IM C300", "IMC300", "C300", "IM C300F"], "color": "color", "type": "laser-mfp", "driver_names": ["RICOH IM C300 PCL 6", "RICOH IM C300 PS"]},
+    {"model": "RICOH IM 2500", "aliases": ["IM 2500", "IM2500"], "color": "mono", "type": "laser-mfp", "driver_names": ["RICOH IM 2500 PCL 6", "RICOH IM 2500 PS"]},
+    {"model": "RICOH IM 3000", "aliases": ["IM 3000", "IM3000", "IM 3500"], "color": "mono", "type": "laser-mfp", "driver_names": ["RICOH IM 3000 PCL 6"]},
+    {"model": "RICOH IM 350", "aliases": ["IM 350", "IM350", "IM 350F", "IM 430F"], "color": "mono", "type": "laser-mfp", "driver_names": ["RICOH IM 350 PCL 6"]},
+    {"model": "RICOH MP C2004", "aliases": ["MP C2004", "MPC2004", "MP C2504", "C2004"], "color": "color", "type": "laser-mfp", "driver_names": ["RICOH MP C2004 PCL 6", "RICOH MP C2004 PS"]},
+    {"model": "RICOH MP C3004", "aliases": ["MP C3004", "MPC3004", "MP C3504", "C3004"], "color": "color", "type": "laser-mfp", "driver_names": ["RICOH MP C3004 PCL 6", "RICOH MP C3004 PS"]},
+    {"model": "RICOH MP C2003", "aliases": ["MP C2003", "MPC2003", "MP C2503", "C2003"], "color": "color", "type": "laser-mfp", "driver_names": ["RICOH MP C2003 PCL 6"]},
+    {"model": "RICOH MP 2555", "aliases": ["MP 2555", "MP2555", "MP 3055", "MP 3555"], "color": "mono", "type": "laser-mfp", "driver_names": ["RICOH MP 2555 PCL 6"]},
+    {"model": "RICOH MP 2014", "aliases": ["MP 2014", "MP2014", "MP 2014D", "MP 2014AD"], "color": "mono", "type": "laser-mfp", "driver_names": ["RICOH MP 2014 PCL 6"]},
+    {"model": "RICOH SP 230DNw", "aliases": ["SP 230DNw", "SP230DNw", "SP 230", "SP 230SFNw"], "color": "mono", "type": "laser", "driver_names": ["RICOH SP 230DNw PCL 6"]},
+    {"model": "RICOH SP 3710DN", "aliases": ["SP 3710DN", "SP3710DN", "SP 3710", "SP 3710SF"], "color": "mono", "type": "laser", "driver_names": ["RICOH SP 3710DN PCL 6"]},
+    {"model": "RICOH SP C261DNw", "aliases": ["SP C261DNw", "SPC261DNw", "SP C261", "SP C261SFNw"], "color": "color", "type": "laser", "driver_names": ["RICOH SP C261DNw PCL 6"]},
+    {"model": "RICOH P 501", "aliases": ["P 501", "P501", "P 502"], "color": "mono", "type": "laser", "driver_names": ["RICOH P 501 PCL 6"]},
+    {"model": "RICOH P C600", "aliases": ["P C600", "PC600"], "color": "color", "type": "laser", "driver_names": ["RICOH P C600 PCL 6"]},
+    {"model": "RICOH M C250FW", "aliases": ["M C250FW", "MC250FW", "M C250"], "color": "color", "type": "laser-mfp", "driver_names": ["RICOH M C250FW PCL 6"]}
+  ]
+}

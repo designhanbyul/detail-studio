@@ -1,0 +1,19 @@
+{
+  "manufacturer": "fujifilm",
+  "models": [
+    {"model": "FUJIFILM ApeosPort C3570", "aliases": ["ApeosPort C3570", "C3570", "ApeosPort-VII C3373", "C3373", "ApeosPort C2570", "C2570"], "color": "color", "type": "laser-mfp", "driver_names": ["FF ApeosPort C3570", "FF ApeosPort C3570 PCL 6"]},
+    {"model": "FUJIFILM ApeosPort C2060", "aliases": ["ApeosPort C2060", "C2060", "ApeosPort-V C2060"], "color": "color", "type": "laser-mfp", "driver_names": ["FF ApeosPort C2060", "FX ApeosPort-V C2060 PCL 6"]},
+    {"model": "FUJIFILM ApeosPort C3060", "aliases": ["ApeosPort C3060", "C3060", "ApeosPort-V C3060", "ApeosPort-VI C3370"], "color": "color", "type": "laser-mfp", "driver_names": ["FF ApeosPort C3060", "FX ApeosPort-V C3060 PCL 6"]},
+    {"model": "FUJIFILM ApeosPort 3560", "aliases": ["ApeosPort 3560", "3560", "ApeosPort 2560"], "color": "mono", "type": "laser-mfp", "driver_names": ["FF ApeosPort 3560"]},
+    {"model": "FUJIFILM Apeos C3060", "aliases": ["Apeos C3060", "Apeos C2560", "Apeos C3570"], "color": "color", "type": "laser-mfp", "driver_names": ["FF Apeos C3060"]},
+    {"model": "FUJIFILM Apeos 3560", "aliases": ["Apeos 3560", "Apeos 2560", "Apeos 4570"], "color": "mono", "type": "laser-mfp", "driver_names": ["FF Apeos 3560"]},
+    {"model": "FUJIFILM ApeosPrint C325 dw", "aliases": ["ApeosPrint C325", "C325dw", "C325 dw"], "color": "color", "type": "laser", "driver_names": ["FF ApeosPrint C325 dw"]},
+    {"model": "FUJIFILM ApeosPrint 4020SD", "aliases": ["ApeosPrint 4020SD", "4020SD"], "color": "mono", "type": "laser", "driver_names": ["FF ApeosPrint 4020SD"]},
+    {"model": "FUJIFILM Apeos C325 dw", "aliases": ["Apeos C325 dw", "Apeos C325 z", "C325z"], "color": "color", "type": "laser-mfp", "driver_names": ["FF Apeos C325 dw"]},
+    {"model": "FUJIFILM DocuPrint P385 dw", "aliases": ["DocuPrint P385", "P385dw", "P385 dw"], "color": "mono", "type": "laser", "driver_names": ["FF DocuPrint P385 dw", "FX DocuPrint P385 dw"]},
+    {"model": "FUJIFILM DocuPrint M385 z", "aliases": ["DocuPrint M385", "M385z", "M385 z"], "color": "mono", "type": "laser-mfp", "driver_names": ["FF DocuPrint M385 z", "FX DocuPrint M385 z"]},
+    {"model": "FUJIFILM DocuPrint CP315 dw", "aliases": ["DocuPrint CP315", "CP315dw", "CP315 dw"], "color": "color", "type": "laser", "driver_names": ["FF DocuPrint CP315 dw", "FX DocuPrint CP315 dw"]},
+    {"model": "FUJIFILM DocuCentre-VII C3373", "aliases": ["DocuCentre-VII C3373", "DocuCentre C3373", "DC-VII C3373"], "color": "color", "type": "laser-mfp", "driver_names": ["FX DocuCentre-VII C3373 PCL 6"]},
+    {"model": "FUJIFILM DocuCentre-V C2265", "aliases": ["DocuCentre-V C2265", "C2265", "DocuCentre C2265"], "color": "color", "type": "laser-mfp", "driver_names": ["FX DocuCentre-V C2265 PCL 6"]}
+  ]
+}

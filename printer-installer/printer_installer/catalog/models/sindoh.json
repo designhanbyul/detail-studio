@@ -1,0 +1,21 @@
+{
+  "manufacturer": "sindoh",
+  "models": [
+    {"model": "Sindoh A400 Series", "aliases": ["A400", "A401", "A405", "A401dn"], "color": "mono", "type": "laser", "driver_names": ["Sindoh A400 Series PCL6", "Sindoh A400 Series"]},
+    {"model": "Sindoh A600 Series", "aliases": ["A600", "A601", "A605", "A610", "A611"], "color": "mono", "type": "laser", "driver_names": ["Sindoh A600 Series PCL6"]},
+    {"model": "Sindoh M400 Series", "aliases": ["M400", "M401", "M405", "M401dn"], "color": "mono", "type": "laser-mfp", "driver_names": ["Sindoh M400 Series PCL6"]},
+    {"model": "Sindoh M600 Series", "aliases": ["M600", "M601", "M605", "M610", "M611"], "color": "mono", "type": "laser-mfp", "driver_names": ["Sindoh M600 Series PCL6"]},
+    {"model": "Sindoh M300 Series", "aliases": ["M300", "M301", "M305"], "color": "mono", "type": "laser-mfp", "driver_names": ["Sindoh M300 Series PCL6"]},
+    {"model": "Sindoh N500 Series", "aliases": ["N500", "N501", "N505", "N510", "N511", "N512"], "color": "mono", "type": "laser-mfp", "driver_names": ["Sindoh N500 Series PCL6", "Sindoh N500 Series PS"]},
+    {"model": "Sindoh N600 Series", "aliases": ["N600", "N601", "N605", "N610", "N611", "N612"], "color": "mono", "type": "laser-mfp", "driver_names": ["Sindoh N600 Series PCL6"]},
+    {"model": "Sindoh N700 Series", "aliases": ["N700", "N701", "N705", "N710", "N711"], "color": "mono", "type": "laser-mfp", "driver_names": ["Sindoh N700 Series PCL6"]},
+    {"model": "Sindoh D200 Series", "aliases": ["D200", "D201", "D202", "D203"], "color": "color", "type": "laser-mfp", "driver_names": ["Sindoh D200 Series PCL6", "Sindoh D200 Series PS"]},
+    {"model": "Sindoh D300 Series", "aliases": ["D300", "D301", "D302", "D310", "D311", "D312", "D320", "D322"], "color": "color", "type": "laser-mfp", "driver_names": ["Sindoh D300 Series PCL6", "Sindoh D300 Series PS"]},
+    {"model": "Sindoh D400 Series", "aliases": ["D400", "D401", "D402", "D410", "D411", "D412", "D420", "D421", "D422", "D450", "D451"], "color": "color", "type": "laser-mfp", "driver_names": ["Sindoh D400 Series PCL6", "Sindoh D400 Series PS"]},
+    {"model": "Sindoh D700 Series", "aliases": ["D700", "D701", "D702", "D710", "D711", "D720", "D721"], "color": "color", "type": "laser-mfp", "driver_names": ["Sindoh D700 Series PCL6", "Sindoh D700 Series PS"]},
+    {"model": "Sindoh C500 Series", "aliases": ["C500", "C501", "C505", "C510", "C511"], "color": "color", "type": "laser", "driver_names": ["Sindoh C500 Series PCL6"]},
+    {"model": "Sindoh CM3021", "aliases": ["CM3021", "CM3020", "CM3022"], "color": "color", "type": "laser-mfp", "driver_names": ["Sindoh CM3021 PCL6"]},
+    {"model": "Sindoh P400 Series", "aliases": ["P400", "P401", "P402", "P410", "P411"], "color": "mono", "type": "laser", "driver_names": ["Sindoh P400 Series PCL6"]},
+    {"model": "Sindoh B400 Series", "aliases": ["B400", "B401", "B405", "B410", "B411", "B412"], "color": "mono", "type": "laser-mfp", "driver_names": ["Sindoh B400 Series PCL6"]}
+  ]
+}
